@@ -1,0 +1,1 @@
+print("ciao dal container Docker su Windows") # Script di test per verificare l'esecuzione del container
